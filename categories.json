@@ -1,0 +1,41 @@
+{
+  "categories": [
+    {
+      "id": "essentials",
+      "name": { "es": "Esenciales", "pt": "Essenciais", "en": "Essentials" },
+      "mods": [
+        "essentials-pack",
+        "silent-asi-loader",
+        "modloader",
+        "cleo",
+        "moonloader",
+        "sampfuncs"
+      ]
+    },
+    {
+      "id": "graphics",
+      "name": { "es": "Gráficos", "pt": "Gráficos", "en": "Graphics" },
+      "mods": [
+        "skygfx-extended",
+        "widescreen-fix"
+      ]
+    },
+    {
+      "id": "fixes",
+      "name": { "es": "Correcciones", "pt": "Correções", "en": "Fixes" },
+      "mods": [
+        "silent-patch",
+        "framerate-vigilante",
+        "open-limit-adjuster"
+      ]
+    },
+    {
+      "id": "tools",
+      "name": { "es": "Utilidades", "pt": "Utilitários", "en": "Tools" },
+      "mods": [
+        "mixsets",
+        "windowed-mode"
+      ]
+    }
+  ]
+}
