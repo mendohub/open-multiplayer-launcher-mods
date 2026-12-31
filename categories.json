@@ -16,6 +16,7 @@
       "id": "graphics",
       "name": { "es": "Gráficos", "pt": "Gráficos", "en": "Graphics" },
       "mods": [
+        "moderncore",
         "skygfx-extended",
         "widescreen-fix"
       ]
